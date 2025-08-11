@@ -1,0 +1,60 @@
+h1 {
+
+    text-align: center;
+    font: bold 2em Arial, sans-serif;
+    color: blue;
+    text-shadow: 3px 0 lightcoral;
+    margin-top: 20px; /* overrides main.css margin */
+}
+
+        
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+    gap: 20px; /* space between books */
+    margin-bottom: 40px;
+
+    /* Push content away from sidebar */
+    margin-left: 180px; /* adjust based on sidebar width */
+}
+
+.books {
+    text-align: center;
+}
+
+.books img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.book p {
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 1.4;
+}  
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns */
+        margin-left: 0; /* remove sidebar gap on mobile */
+    }
+
+    .books img {
+        width: 150px;
+        height: 200px;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+    .container {
+        grid-template-columns: 1fr; /* single column */
+    }
+
+    .books img {
+        width: 100%;
+        height: auto;
+        max-width: 250px;
+    }
+}

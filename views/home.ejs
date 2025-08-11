@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    
+</head>
+<body>
+    <%- include("partials/header", { pageCss: pageCss }) %>
+    
+        <div class="homepage">
+        <p class="tagline">Explore books, movies, K-dramas, and music that touch your soul.</p>
+    
+
+    <main class="intro-section">
+        <section class="about">
+            <h2>About This Website</h2>
+            <p>
+                Welcome to <strong>Beyond The Stars</strong>, a place where art meets emotion. 
+                Discover heartwarming books, captivating movies, soul-stirring music, and unforgettable K-dramas — 
+                all handpicked to inspire and connect with you on a deeper level.
+            </p>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <h3>📚 Books</h3>
+                <p>Dive into stories that stay with you long after the last page.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🎬 Movies</h3>
+                <p>Experience cinematic moments that move your heart and mind.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🎶 Music</h3>
+                <p>Feel the rhythm of songs that resonate with your soul.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🇰🇷 K-Dramas</h3>
+                <p>Lose yourself in emotional, dramatic, and heartfelt series.</p>
+            </div>
+        </section>
+    </main>
+    </div>
+
+    <%- include ("partials/footer.ejs") %>
+</body>
+</html>

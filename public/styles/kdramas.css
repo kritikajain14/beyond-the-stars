@@ -1,0 +1,57 @@
+ h1 {
+
+    text-align: center;
+    font: bold 2em Arial, sans-serif;
+    color: green;
+    text-shadow: 3px 0 yellowgreen;
+    margin-top: 20px; /* spacing below header */
+}
+
+        
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 4 equal columns */
+    gap: 20px; /* space between books */
+    margin-bottom: 40px;
+    /* Push content to avoid sidebar overlap */
+    margin-left: 180px; /* match your sidebar width */
+}
+
+.dramas {
+    text-align: center;
+}
+
+.dramas img {
+    width: 300px;
+    height: 350px;
+    /* object-fit: cover; */
+    border-radius: 5px;
+}
+
+.dramas p {
+    font-size: 18px;
+    line-height: 1.4;
+}
+/* For tablets */
+@media (max-width: 1024px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns */
+        margin-left: 150px; /* reduce space for smaller sidebar */
+    }
+}
+
+/* For mobile devices */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr; /* 1 column */
+        margin-left: 0; /* remove sidebar offset */
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    .dramas img {
+        max-width: 90%;
+    }
+}

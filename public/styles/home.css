@@ -1,0 +1,126 @@
+.homepage {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #0a0a0a;
+    color: white;
+     margin-left: 180px; 
+}
+
+.homepage p {
+    text-align: center;
+} 
+
+
+
+.homepage .tagline {
+    font-size: 1.2em;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+.homepage .intro-section {
+    padding: 40px 20px;
+    max-width: 1100px;
+    /* margin: auto; */
+}
+
+.homepage .about {
+    text-align: center;
+    margin-bottom: 40px;
+    
+}
+
+ h2 {
+    text-align: center;
+    font-size: 2em;
+    color: #ff7eb3;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    
+    
+} 
+
+.homepage .about p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #ccc;
+    
+}
+
+.homepage .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+   
+}
+
+.homepage .feature-card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s ease;
+    border: 1px solid #333;
+}
+
+.homepage .feature-card h3 {
+    margin-top: 0;
+    color: #ff7eb3;
+    text-shadow: 2px 0 blue;
+}
+
+.homepage .feature-card p {
+    color: #bbb;
+    font-size: 0.95em;
+}
+
+.homepage .feature-card:hover {
+    transform: scale(1.05);
+    background: linear-gradient(45deg, #ff758c, #ff7eb3);
+    color: white;
+}
+@media (max-width: 1024px) {
+    .homepage {
+        margin-left: 150px; /* slightly less sidebar gap */
+    }
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+    .homepage {
+        margin-left: 0; /* remove sidebar gap */
+        padding: 10px;
+    }
+
+    .homepage .intro-section {
+        padding: 20px 10px;
+    }
+
+    .homepage .tagline {
+        font-size: 1em;
+    }
+
+    .homepage .about h1 {
+        font-size: 1.5em;
+    }
+}
+
+/* Small mobile view */
+@media (max-width: 480px) {
+    .homepage .about h1 {
+        font-size: 1.3em;
+    }
+
+    .homepage .about p {
+        font-size: 1em;
+    }
+
+    .homepage .features {
+        grid-template-columns: 1fr; /* single column */
+    }
+
+    .homepage .feature-card {
+        padding: 15px;
+    }
+}

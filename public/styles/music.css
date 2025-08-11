@@ -1,0 +1,59 @@
+h1 {
+    text-align: center;
+    font: bold 2em Arial, sans-serif;
+    color: red;
+    text-shadow: 3px 0 rebeccapurple;
+    margin-top: 20px; /* ensures spacing under header */
+}
+h2 {
+    text-align: center;
+    font: bold 1.5em Arial, sans-serif;
+    color: rosybrown;
+    text-shadow: 2px 0 royalblue;
+    margin-top: 20px;
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 10px;
+}
+
+.container p{
+    margin-left: 180px
+}
+
+
+.playlist{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+    gap: 20px; /* space between books */
+    margin-bottom: 40px;
+     /* Avoid overlapping sidebar */
+    margin-left: 180px; /* adjust if sidebar width changes */
+}
+
+.music img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.music img:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+/* Make it responsive */
+@media (max-width: 900px) {
+    .music {
+        width: 48%; /* 2 in a row for tablets */
+        
+    }
+}
+
+@media (max-width: 500px) {
+    .music {
+        width: 98%; /* 1 in a row for mobile */
+    }
+}

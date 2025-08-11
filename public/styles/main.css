@@ -1,0 +1,61 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #0a0a0a;
+            color: white;
+             /* Adjust based on sidebar width */
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+            margin-left: 180px;
+        }
+
+        .sidebar {
+            position: fixed;
+            top: 100px;
+            left: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .btn {
+            background: linear-gradient(45deg, #ff7eb3, #ff758c);
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background: linear-gradient(45deg, #ff758c, #ff7eb3);
+        }
+
+
+/* Tablet view: make sidebar horizontal at top */
+@media (max-width: 900px) {
+    .sidebar {
+        position: static;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+        background-color: #111;
+    }
+}
+
+/* Mobile view: stack buttons nicely and reduce padding */
+@media (max-width: 500px) {
+    .btn {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+}
